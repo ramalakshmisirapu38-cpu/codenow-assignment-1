@@ -1,0 +1,549 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: #f9f7ff;
+    color:#333;
+}
+
+html{
+    overflow-x: hidden;
+    scroll-padding-top: 80px;
+    scroll-behavior: smooth;
+}
+.header{
+    width: 100%;
+    height: 100px;
+    background-color: rgba(255,255,255,0.8);
+    box-shadow: 5px 5px 10px black;
+    padding: 0 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top:0;
+    left:0;
+    z-index:100;
+}
+.header .title{
+    margin-top: 30px;
+    font-size: 30px;
+    padding:20px 10px;
+}
+
+.header .links{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 2em;
+}
+
+.header i{
+    display:none;
+}
+
+.header .links a{
+    text-decoration: none;
+    color: #444;
+    font-weight: 550;
+    position:relative;
+}
+.header .links a span{
+    position: absolute;
+    left:0;
+    bottom:-6px;
+    border-radius: 2px;
+    width:0%;
+    height:4px;
+    background-color: #a78bfa;
+    transition:all ease-in 300ms;
+}
+
+.header .links a:hover span{
+    width:100%;
+}
+.hero-section{
+    width:100%;
+    height: 450px;
+    margin-top:80px;
+    padding: 20px 3%;
+    background-color: linear-gradient(to right, #e0e7ff, #fce7f3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+}
+
+.hero-section .left {
+    width:50%;
+    height: 100%;
+    padding: 20px;
+    background-color:#fff;
+    border: 1px solid rgb(203, 203, 225);
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 15px;
+}
+
+.hero-section .right{
+    width:50%;
+    height: 100%;
+    border: 4px solid rgb(185, 222, 245);
+    background-position: center;
+    background-size: cover;
+}
+.hero-section .right img{
+    width:100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-section .left h1{
+    color:  #7c3aed;
+    font: weight 600px;;
+}
+
+.hero-section .left h3{
+    color: #a78bfa;
+}
+
+.hero-section .left button{
+    color: white;
+    background-color: rgb(84, 84, 234);
+    padding: 10px;
+    border-radius:5px;
+    font-weight: 600;
+    font-size: larger;
+    border: none;
+    cursor: pointer;
+}
+
+.hero-section .left p{
+    text-align: justify;
+    font-size:15px;
+    color: black;
+}
+.feature-section{
+    width: 100%;
+    padding: 20px 5%;
+    background-color: lavender;
+}
+.feature-section .title h2{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+
+}
+.feature-section .cards{
+    width:100%;
+    padding: 20px 5%;
+    border: 1px solid rgb(33, 29, 29);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    object-fit: cover;
+}
+.feature-section .cards .card{
+    width:30%;
+    height:500px;
+    background-color: #fff;
+    border: 2px solid rgb(185, 226, 239);
+    border-radius: 3%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 15px;
+    cursor: pointer;
+    transition: all ease-in-out 350ms;
+
+}
+.feature-section .cards .card img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 3%;
+}
+.feature-section .cards .card p{
+    color: #555;
+    padding: 0 4%;
+    font-size:15px;
+    line-height:25px;
+    text-align: justify;
+}
+.feature-section .cards .card h2{
+    color: rgb(18, 97, 234);
+}
+.feature-section .cards .card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 15px rgb(12, 10, 10);
+}
+
+.about-container{
+    background-color:linear-gradient(to right, #e0f2fe, #fce7f3);
+    width:100%;
+    padding:40px 5%;
+}
+.about-container .information{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2em;
+    flex-wrap: wrap;
+}
+.about-container .title h2{
+    width:100%;
+    height: 50px;
+    display: flex;
+    font-size:20px;
+    align-items: center;
+    justify-content: center;
+}
+.about-container .information .left p{
+    color:#333;
+    line-height: 50px;
+    margin: 5px;
+    font-size: 20px;
+    text-align:justify;
+}
+.about-container .information .left{
+    width: 48%;
+
+}
+.about-container .information .right{
+    width: 48%;
+    object-fit: cover;
+}
+.about-container .information .right img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.gallery-section .images {
+    width: 100%;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    object-fit: cover;
+}
+.gallery-section .title{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: 550;
+}
+
+.gallery-section .images img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gallery-section .images img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px lightseagreen;
+}
+.benefits-section {
+    width: 100%;
+    padding: 60px 8%;
+    background-color: #f5f7fb;
+    text-align: center;
+}
+
+.title {
+    font-size: 40px;
+    margin-bottom: 50px;
+    font-weight: bold;
+    color: #222;
+}
+
+.benefits-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 per row */
+    gap: 30px;
+}
+
+.benefit-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.benefit-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #393434;
+}
+
+.benefit-card p {
+    font-size: 15px;
+    color: #181313;
+}
+.icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+    color: #70b4b5; 
+}
+.Customer-testimonals{
+    width:100%;
+
+}
+.Customer-testimonals h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:2em;
+}
+.Customer-testimonals h2{
+    display:flex;
+    align-items: start;
+    justify-content: space-between;
+}
+.Customer-testimonals p{
+    display:flex;
+    align-items: start;
+    justify-content: space-between;
+    text-align: justify;
+    font-weight: 400;
+    font-size: 15px;
+}
+.contact-section {
+    width: 100%;
+    padding: 30px 8%;
+    background-color: lavender;
+}
+
+.contact-section .title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #222;
+}
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.contact-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #4a6cf7;
+}
+
+.contact-form button {
+    padding: 12px;
+    border: none;
+    background-color: #4a6cf7;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #2d4ed8;
+}
+
+.contact-info {
+    width: 100%;
+    font-size: 16px;
+    color: #333;
+    line-height: 28px;
+}
+.contact-info h3 {
+    margin-bottom: 10px;
+    color: #111;
+}
+.footer-container {
+    width: 100%;
+    height:300px;
+    padding: 40px 5%;
+    background-color: #222;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.footer-container .col-3 {
+    width: 40%;
+    color: #ddd;
+}
+
+.footer-container .col-3 h2 {
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.footer-container .col-3 p {
+    font-size: 15px;
+    line-height: 24px;
+    text-align: justify;
+    color: #ccc;
+}
+.footer-container .col-2 {
+    width: 25%;
+    color: #ddd;
+}
+
+.footer-container .col-2 h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.footer-container .col-2 ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-container .col-2 ul li {
+    margin-bottom: 8px;
+}
+
+.footer-container .col-2 ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.footer-container .col-2 ul li a:hover {
+    color: #4a6cf7;
+}
+.footer-caption {
+    width: 100%;
+    padding: 15px;
+    background-color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer-caption p {
+    font-size: 14px;
+    color: #aaa;
+    text-align: center;
+}
+@media (max-width: 768px) {
+    .header .links{
+        display:none;
+    }
+    .header i{
+        display: block;
+    }
+    .hero-section{
+        flex-direction: column;
+        height:800px;
+    }
+    .hero-section .left{
+        width:100%;
+    }
+    .hero-section .left button{
+        padding:3px;
+        
+    }
+    .hero-section .left h1{
+        font-size:1.5em;
+    }
+    .hero-section .right{
+        width:100%;
+        
+    }
+    .hero-section .right img{
+        width:100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .about-container .title h2{
+        font-size:1.2em;
+    }
+   
+    .feature-section .cards .card {
+        width: 100%;
+    }
+    .about-container .information {
+        flex-direction: column;
+    }
+    .about-container .information .left,
+    .about-container .information .right {
+        width: 100%;
+    }
+    .gallery-section .images {
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .benefits-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .Customer-testimonals h2,
+    .Customer-testimonals p {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-form,
+    .contact-info {
+        width: 100%;
+    }
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+
+    .footer-container .col-3,
+    .footer-container .col-2 {
+        width: 100%;
+    }
+}
